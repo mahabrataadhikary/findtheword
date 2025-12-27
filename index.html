@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find The Word | A Word Finding Game</title>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-animation"></div>
+
+    <header>
+        <div class="logo">
+            <i data-lucide="." size="24" stroke-width="3"></i>
+            <div>
+                <span>FindTheWord</span>
+                <div class="difficulty-indicator" id="difficulty-text">Easy</div>
+            </div>
+        </div>
+        <div class="game-stats">
+            <div class="stat-item">
+                <i data-lucide="trophy" size="18" color="#facc15"></i>
+                <span>Level <span id="level-num">1</span></span>
+            </div>
+            <div class="stat-item" id="timer-container">
+                <i data-lucide="clock" size="18"></i>
+                <span id="timer-val">240s</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="game-container">
+            <div class="grid-wrapper">
+                <div id="word-grid"></div>
+            </div>
+
+            <div class="word-list-panel">
+                <h3><i data-lucide="list" size="20"></i> Word Hunt (<span id="word-count-needed">5</span>)</h3>
+                <div id="word-list"></div>
+                <div style="margin-top: 24px; text-align: center;">
+                    <button class="btn btn-primary" id="reshuffle-btn">
+                        <i data-lucide="refresh-cw" size="16"></i> Reshuffle Grid
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <section class="contact-section">
+            <h4>💡 Have a better game idea?</h4>
+            <p>I'm always looking to improve and build new challenges. If you have any suggestion to improve this game or a new game concept, reach out to me !</p>
+            <div class="contact-links">
+                <a href="mailto:clickforyou99@gmail.com?subject=Game%20Suggestion&body=Hello !%20I%20have%20a%20game%20suggestion%20or%20a%20new%20idea%20to%20share."class="contact-btn">
+                    <i data-lucide="lightbulb" size="18"></i> New Game Suggestion
+                </a>
+
+                <a href="mailto:clickforyou99@gmail.com?subject=Game%20Improvement&body=Hello !%20Need%20a%20improvment%20in%20this%20game%20that%20is :"class="contact-btn">
+                    <i data-lucide="info" size="18"></i> Improvement in this game
+                </a>
+
+                <a href="https://www.linkedin.com/in/mahabrataadhikary/" target="_blank" class="contact-btn">
+                    <i data-lucide="linkedin" size="18"></i>
+                </a>
+
+                <a href="mailto:mahabrataadhikary@gmail.com" target="_blank" class="contact-btn">
+                    <i data-lucide="mail" size="18"></i>
+                </a>
+
+                <a href="https://www.instagram.com/iammahabrata" target="_blank" class="contact-btn">
+                    <i data-lucide="instagram" size="18"></i>
+                </a>
+
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal" id="modal-content"></div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>BUILD AND DESIGN BY MAHA</p>
+            <p>&copy; 2025 FindTheWord.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
